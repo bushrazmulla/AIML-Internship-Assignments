@@ -1,0 +1,29 @@
+1. Google Maps
+Uses machine learning to analyze traffic data, user movement, and historical patterns to predict fastest routes and travel time.
+
+2. YouTube Recommendations
+ML algorithms track watch history, likes, and viewing behavior to suggest videos using recommendation systems.
+
+3. Instagram Feed & Reels
+AI analyzes posts you like, share, or watch longer to personalize your feed using deep learning models.
+
+4. Google Assistant / Siri / Alexa
+Uses Natural Language Processing (NLP) to understand speech, recognize voice commands, and provide responses.
+
+5. Gmail Spam Filter
+Machine learning models detect spam emails by learning patterns from email content, sender behavior, and user feedback.
+
+6. Netflix Recommendations
+Uses collaborative filtering ML algorithms to suggest shows based on viewing history and similar user preferences.
+
+7. Face Unlock in Smartphone
+Uses computer vision and deep learning to recognize facial features and match them with stored data.
+
+8. Online Shopping (Amazon / Flipkart Suggestions)
+ML analyzes browsing history, purchase behavior, and search patterns to recommend products.
+
+9. Google Search Autocomplete
+Predicts search queries using ML models trained on popular searches and user typing behavior.
+
+10. Keyboard Word Prediction (Gboard)
+Uses language models to predict next words based on typing patterns and common sentence structures.
